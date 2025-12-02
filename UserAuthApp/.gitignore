@@ -1,0 +1,9 @@
+/target/
+*.class
+*.log
+*.iml
+/.idea/
+/.vscode/
+lib/ojdbc*.jar
+.DS_Store
+/bin/
